@@ -1,0 +1,63 @@
+[ {
+  "id" : "2055c4c9-3d2b-caee-2bd8-cb218bfd8bcc",
+  "name" : "field_group",
+  "label" : "Field group",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : 1,
+    "max" : null,
+    "sorting_label_field" : null,
+    "default" : 1
+  },
+  "children" : [ {
+    "id" : "9a83d8f3-4fb2-833e-3030-a25d01807d4f",
+    "name" : "image_field",
+    "label" : "Image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://244243004.fs1.hubspotusercontent-na2.net/hubfs/244243004/third.jpg",
+      "alt" : "third",
+      "loading" : "lazy",
+      "width" : 612,
+      "height" : 407,
+      "max_width" : 612,
+      "max_height" : 407
+    }
+  }, {
+    "id" : "91fcaad8-d579-4853-c86a-f7af8fd962a8",
+    "name" : "text_field",
+    "label" : "Text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Plz give order"
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "image_field" : {
+      "size_type" : "auto",
+      "src" : "https://244243004.fs1.hubspotusercontent-na2.net/hubfs/244243004/third.jpg",
+      "alt" : "third",
+      "loading" : "lazy",
+      "width" : 612,
+      "height" : 407,
+      "max_width" : 612,
+      "max_height" : 407
+    },
+    "text_field" : "Plz give order"
+  } ]
+} ]

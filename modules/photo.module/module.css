@@ -1,0 +1,46 @@
+.carousel-wrapper {
+      position: relative;
+      width: 600px;
+      margin: auto;
+      overflow: hidden;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .carousel-slide {
+      text-align: center;
+    }
+
+    .carousel-slide img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .carousel-caption {
+      margin-top: 10px;
+      font-size: 16px;
+      color: #333;
+    }
+
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.5);
+      color: white;
+      border: none;
+      font-size: 24px;
+      padding: 10px 16px;
+      cursor: pointer;
+      border-radius: 50%;
+    }
+
+    .carousel-btn.left {
+      left: 10px;
+    }
+
+    .carousel-btn.right {
+      right: 10px;
+    }

@@ -1,0 +1,32 @@
+[ {
+  "id" : "d63262d6-220c-2cb6-5e60-3dd931c4d79f",
+  "name" : "image_field",
+  "label" : "Image",
+  "required" : true,
+  "locked" : false,
+  "responsive" : true,
+  "resizable" : true,
+  "show_loading" : false,
+  "type" : "image",
+  "display_width" : null,
+  "default" : {
+    "size_type" : "auto_custom_max",
+    "src" : "https://244243004.fs1.hubspotusercontent-na2.net/hubfs/244243004/second.jpeg",
+    "alt" : "second",
+    "loading" : "lazy",
+    "width" : 3000,
+    "height" : 2000,
+    "max_width" : 2000,
+    "max_height" : 1333.3333333333333
+  }
+}, {
+  "id" : "d02ee8e2-8925-b83e-e759-57a6566b3ffd",
+  "name" : "text_field",
+  "label" : "Text",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "working"
+} ]

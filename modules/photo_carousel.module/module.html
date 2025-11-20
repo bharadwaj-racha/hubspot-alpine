@@ -1,0 +1,45 @@
+<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+
+<div x-data="{
+    current: 0,
+    slides: [
+        {% for item in module.field_group %}
+            {% if item.image_field.src %}
+            {
+                src: '{{ item.image_field.src|escape }}',
+                caption: '{{ item.text_field|escape }}'
+            }{% if not loop.last %},{% endif %}
+            {% endif %}
+        {% endfor %}
+    ]
+  }" class="photo-carousel">
+
+  <div class="carousel-wrapper">
+
+    <template x-for="(slide, index) in slides" :key="index">
+      <div 
+        class="carousel-slide"
+        x-show="current === index"
+        x-transition:enter="transition ease-out duration-700"
+        x-transition:enter-start="opacity-0 translate-x-4"
+        x-transition:enter-end="opacity-100 translate-x-0"
+        x-transition:leave="transition ease-in duration-700"
+        x-transition:leave-start="opacity-100 translate-x-0"
+        x-transition:leave-end="opacity-0 -translate-x-4"
+      >
+        <img :src="slide.src" :alt="slide.caption" class="carousel-img">
+        <div class="carousel-caption" x-text="slide.caption"></div>
+      </div>
+    </template>
+
+  </div>
+
+  <button class="carousel-btn left" @click="current = (current === 0 ? slides.length - 1 : current - 1)">
+    &#10094;
+  </button>
+
+  <button class="carousel-btn right" @click="current = (current === slides.length - 1 ? 0 : current + 1)">
+    &#10095;
+  </button>
+
+</div>

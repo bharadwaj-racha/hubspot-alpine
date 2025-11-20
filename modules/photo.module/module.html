@@ -1,0 +1,31 @@
+<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+
+<div x-data="{
+    current: 0,
+    slides: [
+      {src: '{{ module.image_field }}', caption: '{{ module.text_field }}'},
+      {src: 'https://via.placeholder.com/600x400?text=Slide+2', caption: 'Caption 2'},
+      {src: 'https://via.placeholder.com/600x400?text=Slide+3', caption: 'Caption 3'},
+      {src: 'https://via.placeholder.com/600x400?text=Slide+4', caption: 'Caption 4'}
+    ]
+  }" class="carousel-wrapper">
+
+  <!-- Slides -->
+  <template x-for="(slide, index) in slides" :key="index">
+    <div class="carousel-slide" x-show="current === index" x-transition>
+      <img :src="slide.src" :alt="slide.caption">
+      <div class="carousel-caption" x-text="slide.caption"></div>
+    </div>
+  </template>
+
+  <!-- Previous Button -->
+  <button class="carousel-btn left" @click="current = (current === 0 ? slides.length - 1 : current - 1)">
+    &#10094;
+  </button>
+
+  <!-- Next Button -->
+  <button class="carousel-btn right" @click="current = (current === slides.length - 1 ? 0 : current + 1)">
+    &#10095;
+  </button>
+
+</div>
